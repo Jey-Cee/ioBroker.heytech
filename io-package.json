@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "heytech",
-    "version": "1.1.12",
+    "version": "1.1.13",
     "news": {
+      "1.1.13": {
+        "en": "* test: cover socket disconnects during HEYtech initialization and queued commands\n* fix: recheck socket while draining pending HEYtech commands\n* chore(deps): bump follow-redirects from 1.16.1 to 1.16.2\n* style: apply Prettier formatting to initialization socket guard\n* fix: stop initialization writes when HEYtech socket disconnects",
+        "de": "Abhängigkeiten aktualisiert",
+        "ru": "Обновлены зависимости",
+        "pt": "Dependências atualizadas",
+        "nl": "Afhankelijkheden bijgewerkt",
+        "fr": "Dépendances mises à jour",
+        "it": "Dipendenze aggiornate",
+        "es": "Dependencias actualizadas",
+        "pl": "Zaktualizowano zależności",
+        "uk": "Оновлено залежності",
+        "zh-cn": "更新依赖"
+      },
       "1.1.12": {
         "en": "* chore(deps-dev): bump fast-uri from 3.1.7 to 3.1.9\n* chore(deps-dev): bump proxy-addr from 2.0.7 to 2.0.8\n* chore(deps): bump follow-redirects from 1.16.0 to 1.16.1\n* chore(deps-dev): bump @grpc/grpc-js from 1.14.3 to 1.14.5\n* chore(deps): bump axios from 1.18.1 to 1.20.0",
         "de": "Abhängigkeiten aktualisiert",
@@ -119,19 +132,6 @@
         "pl": "naprawić niektóre problemy znalezione przez sprawdzacz adaptera",
         "uk": "виправити деякі проблеми, знайдені за допомогою адаптера",
         "zh-cn": "修正适配器检查器发现的一些问题"
-      },
-      "1.1.3": {
-        "en": "automate release",
-        "de": "automatenfreigabe",
-        "ru": "автоматическое высвобождение",
-        "pt": "automatizar a liberação",
-        "nl": "automatiseren",
-        "fr": "automatiser la libération",
-        "it": "rilascio automatico",
-        "es": "automate release",
-        "pl": "automatyzacji wydania",
-        "uk": "автоматичний реліз",
-        "zh-cn": "自动释放"
       }
     },
     "titleLang": {
